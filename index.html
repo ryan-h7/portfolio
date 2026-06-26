@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Griff — developer portfolio showcasing web projects and experiments.">
+  <title>Griff · Portfolio</title>
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a href="#" class="nav-logo">G.</a>
+    <ul class="nav-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Developer Portfolio</p>
+        <h1>Building things<br>that <em>work</em> and <em>play</em>.</h1>
+        <p class="hero-desc">
+          A collection of web projects — from interactive games to tools and experiments.
+          Each one built from scratch, shipped, and ready to explore.
+        </p>
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="orbit orbit-3"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <p>Things I've built and shipped.</p>
+      </div>
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+
+    <section id="about" class="section section-about">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>About</h2>
+          <p>
+            I'm a developer who enjoys turning ideas into working software — especially
+            in the browser, where you can click a link and immediately see the result.
+          </p>
+          <p>
+            My projects span games, interactive tools, and full-stack applications.
+            I care about clean code, thoughtful UX, and shipping things that are fun to use.
+          </p>
+        </div>
+        <div class="about-skills">
+          <h3>Stack</h3>
+          <ul class="skill-tags">
+            <li>JavaScript</li>
+            <li>HTML / CSS</li>
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <h2>Get in Touch</h2>
+      <p class="contact-desc">Have a question or want to collaborate? Reach out.</p>
+      <div class="contact-links">
+        <a href="mailto:hello@example.com" class="contact-link">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">hello@example.com</span>
+        </a>
+        <a href="https://github.com/griff" class="contact-link" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/griff</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Griff. Built with HTML, CSS &amp; JS.</p>
+  </footer>
+
+  <script type="module" src="js/portfolio.js"></script>
+</body>
+</html>
